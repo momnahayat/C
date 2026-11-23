@@ -1,12 +1,70 @@
-﻿"natal.exe" (Win32): Carregado "C:\Users\aluno\Downloads\natal\x64\Debug\natal.exe". Símbolos carregados.
-"natal.exe" (Win32): Carregado "C:\Windows\System32\ntdll.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"natal.exe" (Win32): Carregado "C:\Windows\System32\kernel32.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"natal.exe" (Win32): Carregado "C:\Windows\System32\KernelBase.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"natal.exe" (Win32): Carregado "C:\Windows\System32\vcruntime140d.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"natal.exe" (Win32): Carregado "C:\Windows\System32\ucrtbased.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-O thread 11840 foi fechado com o código 0 (0x0).
-"natal.exe" (Win32): Carregado "C:\Windows\System32\kernel.appcore.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"natal.exe" (Win32): Carregado "C:\Windows\System32\msvcrt.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-O thread 46980 foi fechado com o código 0 (0x0).
-O thread 45992 foi fechado com o código 0 (0x0).
-O programa "[42348] natal.exe" foi fechado com o código 0 (0x0).
+
+#include <stdio.h>
+#include <locale.h>
+
+int main(void)
+
+{
+
+	setlocale(LC_ALL, "");
+
+	char* Names[3] = { "Matheus","Lavanya","Clara" };
+
+	char* Produtos[3] = { "Bolo","Champagne","CTCandy" };
+
+	int i, j, Qtd[3][3], QtTotal = 0, TPes = 0, Tprod = 0;
+
+	for (i = 0; i < 3; i++)
+
+	{
+
+		for (j = 0; j < 3; j++)
+
+		{
+
+			printf("%s trouxe quantos %s\n", Names[i], Produtos[j]);
+
+			scanf_s("%d", &Qtd[i][j]);
+
+			QtTotal = QtTotal + Qtd[i][j];
+
+		}
+
+	}
+
+	for (i = 0; i < 3; i++)
+
+	{
+
+		for (j = 0; j < 3; j++)
+
+		{
+
+			TPes = TPes + Qtd[i][j];
+
+		}
+
+		printf("A quantidade total de trazida por %s é: %i \n", Names[i], TPes);
+
+		TPes = 0;
+
+	}
+
+	
+
+	for (j = 0; j < 3; j++)
+	{
+		for (i = 0;i < 3; i++)
+		{
+			Tprod = Tprod + Qtd[i][j];
+
+		}
+
+		printf("A quantidade total de produtos é: %i \n",Tprod);
+		Tprod = 0;
+	}
+	       printf("A quantidade total de produtos é: %i \n", QtTotal);
+
+
+	return 0;
+}
