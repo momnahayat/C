@@ -1,0 +1,12 @@
+﻿"natal.exe" (Win32): Carregado "C:\Users\aluno\Downloads\natal\x64\Debug\natal.exe". Símbolos carregados.
+"natal.exe" (Win32): Carregado "C:\Windows\System32\ntdll.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+"natal.exe" (Win32): Carregado "C:\Windows\System32\kernel32.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+"natal.exe" (Win32): Carregado "C:\Windows\System32\KernelBase.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+"natal.exe" (Win32): Carregado "C:\Windows\System32\vcruntime140d.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+"natal.exe" (Win32): Carregado "C:\Windows\System32\ucrtbased.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+O thread 11840 foi fechado com o código 0 (0x0).
+"natal.exe" (Win32): Carregado "C:\Windows\System32\kernel.appcore.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+"natal.exe" (Win32): Carregado "C:\Windows\System32\msvcrt.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
+O thread 46980 foi fechado com o código 0 (0x0).
+O thread 45992 foi fechado com o código 0 (0x0).
+O programa "[42348] natal.exe" foi fechado com o código 0 (0x0).
