@@ -1,13 +1,13 @@
-﻿"o reverso da moeda.exe" (Win32): Carregado "C:\Users\aluno\Downloads\o reverso da moeda\x64\Debug\o reverso da moeda.exe". Símbolos carregados.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\ntdll.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\kernel32.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\KernelBase.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\apphelp.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\vcruntime140d.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\ucrtbased.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-O thread 15672 foi fechado com o código 0 (0x0).
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\kernel.appcore.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-"o reverso da moeda.exe" (Win32): Carregado "C:\Windows\System32\msvcrt.dll". Carregamento do símbolo desabilitado pela configuração de inclusão/exclusão.
-O thread 29632 foi fechado com o código 0 (0x0).
-O thread 33832 foi fechado com o código 0 (0x0).
-O programa "[33124] o reverso da moeda.exe" foi fechado com o código 0 (0x0).
+#include <stdio.h>
+#include <locale.h>
+int main(void)
+{
+	setlocale(LC_ALL, "");
+	char* Nome[5] = { "hania","Dua","Noor","Hifza","Abdullah" };
+	int i;
+	for (i = 4; i > 0; i--)
+	{
+		printf("%s -", Nome[i]);
+	}
+
+	return 0;
